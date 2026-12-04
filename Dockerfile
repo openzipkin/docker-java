@@ -17,7 +17,7 @@ ARG docker_parent_image=ghcr.io/openzipkin/alpine:3.24.4
 # When updating, also update the README
 #  * Use current version from https://pkgs.alpinelinux.org/packages?name=openjdk25, stripping
 #    the `-rX` at the end.
-ARG java_version=25.0.5.0.3_p1
+ARG java_version=25.0.5.1_p2
 ARG java_home=/usr/lib/jvm/java-25-openjdk
 
 FROM $docker_parent_image AS base
